@@ -1,0 +1,52 @@
+﻿<Window x:Class="PlayADer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PlayADer"
+        mc:Ignorable="d"
+        Title="Play a Der" Height="450" Width="800">
+    <Window.Resources>
+        <local:DoubleToThicknessConverter x:Key="DoubleToThicknessConverter"/>
+    </Window.Resources>
+    <Grid>
+        <Frame NavigationUIVisibility="Hidden" x:Name="Box">
+            <Frame.Content>
+                <Page>
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="280"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+                        <Grid>
+                            <Button x:Name="NCR" Click="NCR_Click" Background="White" Foreground="Green" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="-50,-50,0,0" Content="开始游戏"/>
+                        </Grid>
+                        <Grid HorizontalAlignment="Center" VerticalAlignment="Center" Background="White">
+                            <Grid.Margin>
+                                <MultiBinding Converter="{StaticResource DoubleToThicknessConverter}">
+                                    <Binding ElementName="Xbox" Path="Value"/>
+                                    <Binding ElementName="Ybox" Path="Value"/>
+                                </MultiBinding>
+                            </Grid.Margin>
+                            <Border BorderBrush="Black" BorderThickness="2"/>
+                            <TextBlock Text="Play a Der" FontSize="30" Margin="50"/>
+                        </Grid>
+                        <Grid Grid.Row="1">
+                            <Slider x:Name="Xbox" Value="-50" Minimum="-500" Maximum="500" VerticalAlignment="Center"/>
+                            <Slider x:Name="Ybox" Orientation="Vertical" Value="-50" Minimum="-200" Maximum="200" HorizontalAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                                <Slider.RenderTransform>
+                                    <TransformGroup>
+                                        <ScaleTransform/>
+                                        <SkewTransform/>
+                                        <RotateTransform Angle="180"/>
+                                        <TranslateTransform/>
+                                    </TransformGroup>
+                                </Slider.RenderTransform>
+                            </Slider>
+                        </Grid>
+                    </Grid>
+                </Page>
+            </Frame.Content>
+        </Frame>
+    </Grid>
+</Window>

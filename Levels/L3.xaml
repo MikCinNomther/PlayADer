@@ -1,0 +1,26 @@
+﻿<Page x:Class="PlayADer.Levels.L3"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:PlayADer.Levels"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="L3">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid Margin="50,0,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <TextBlock Text="请删除"/>
+            <TextBox TextChanged="TextBox_TextChanged" Cursor="Arrow" Width="Auto" Grid.Column="1" Margin="-2,-1,0,0" Background="Transparent" BorderBrush="Transparent" Text="文本框里的文字"/>
+        </Grid>
+        <TextBox TextWrapping="WrapWithOverflow" FontFamily="STKaiti" FontSize="20" Grid.Row="1" Margin="10" Text="           木兰诗&#xD;&#xA;       唧(jī)唧复唧唧，木兰当户织。不闻机杼(zhù)声，惟闻女叹息。 问女何所思，问女何所忆。女亦无所思，女亦无所忆。昨夜见军帖（tiě），可汗（kè hán）大点兵。军书十二卷，卷卷有爷名。阿爷无大儿，木兰无长兄。愿为(wèi)市鞍(ān)马，从此替爷征。&#xD;&#xA;　　东市买骏马，西市买鞍鞯（jiān），南市买辔（pèi）头，北市买长鞭。旦辞爷娘去，暮宿黄河边。不闻爷娘唤女声，但闻黄河流水鸣溅溅（jiān jiān）。旦辞黄河去，暮至黑山头。不闻爷娘唤女声，但闻燕山胡骑(jì)鸣啾啾(jiū jiū)。&#xD;&#xA;　　万里赴戎(róng)机，关山度若飞。朔（shuò)气传金柝（tuò），寒光照铁衣。将军百战死，壮士十年归。&#xD;&#xA;　　归来见天子，天子坐明堂。策勋十二转，赏赐百千强(qiáng)。可汗问所欲，木兰不用尚书郎，愿驰千里足，送儿还故乡。&#xD;&#xA;　　爷娘闻女来，出郭相扶将（jiāng）；阿姊（zǐ）闻妹来，当户理红妆；小弟闻姊来，磨刀霍霍(huò huò）向猪羊。开我东阁门，坐我西阁床。脱我战时袍，著（zhuó)我旧时裳（cháng）。当窗理云鬓(bìn)，对镜帖(tiē)花黄。出门看火伴，火伴皆惊惶。同行十二年，不知木兰是女郎。　&#xD;&#xA;　　雄兔脚扑朔，雌兔眼迷离；双兔傍(bàng)地走，安能辨我是雄雌？"/>
+    </Grid>
+</Page>
